@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | IRONFIT</title>
+  <!-- LINK CORRIGIDO -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="login-wrapper">
+    <div class="login-box">
+      <h2><i class="fa-solid fa-lock"></i> Área Restrita</h2>
+
+      <div class="form-group">
+        <label for="user">Usuário</label>
+        <input id="user" type="text" placeholder="Digite seu usuário">
+      </div>
+
+      <div class="form-group">
+        <label for="pass">Senha</label>
+        <input id="pass" type="password" placeholder="Digite sua senha">
+      </div>
+
+      <button onclick="login()" class="btn-primary" style="width: 100%;">ENTRAR NO SISTEMA</button>
+      
+      <p style="margin-top: 20px; text-align: center;">
+          <a href="index.html" style="color: #666; text-decoration: none; font-size: 0.9rem;">← Voltar ao site</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- SCRIPT CORRIGIDO -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

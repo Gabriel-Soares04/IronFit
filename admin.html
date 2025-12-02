@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRONFIT | ADMIN</title>
+  <!-- LINK CORRIGIDO -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <script>
+    if (localStorage.getItem("admin") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <header>
+    <h1><span style="color:var(--primary)">IRONFIT</span> ADMIN</h1>
+    <nav>
+      <a href="index.html">🏠 Ver Site</a>
+      <a onclick="logout()" style="cursor:pointer; color: #ff4444;">🚪 Sair</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="crud">
+      <h2>Gerenciar Produtos</h2>
+      
+      <div class="admin-form-container">
+        <h3>Adicionar / Editar</h3>
+
+        <div class="form-group">
+          <label>Nome do Produto:</label>
+          <input id="name" type="text" placeholder="Ex: Creatina Pura">
+        </div>
+
+        <div class="form-group">
+          <label>Preço (R$):</label>
+          <input id="price" type="number" step="0.01" placeholder="Ex: 89.90">
+        </div>
+
+        <div class="form-group">
+          <label>Descrição:</label>
+          <textarea id="desc" rows="3" placeholder="Detalhes do produto..."></textarea>
+        </div>
+
+        <div class="image-upload-container">
+            <label>Imagem do Produto:</label>
+            <input type="file" id="fileInput" accept="image/*" class="input-file">
+            <p style="margin: 5px 0; font-size: 0.9rem; color: #777;">OU cole o link:</p>
+            <input type="text" id="urlInput" placeholder="https://..." oninput="atualizarPreviewURL()" style="width:100%">
+            <input type="hidden" id="imgFinal">
+            <div id="previewContainer">
+                <span id="previewText">A imagem aparecerá aqui</span>
+            </div>
+        </div>
+
+        <button onclick="addProduct()" class="btn-primary" style="width:100%; margin-top:20px; font-size:1.1rem;">ADICIONAR PRODUTO</button>
+      </div>
+
+      <h2 style="margin-top: 50px;">Produtos Cadastrados</h2>
+      <div id="product-list" class="product-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+  
+  <!-- SCRIPT CORRIGIDO -->
+  <script type="module" src="app.js"></script>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("admin");
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>

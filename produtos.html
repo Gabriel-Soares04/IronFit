@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRONFIT - Produtos</title>
+  <!-- LINK CORRIGIDO -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <script>
+    if (localStorage.getItem("admin") === "true") {
+      localStorage.removeItem("admin");
+    }
+  </script>
+  
+  <header>
+    <h1><i class="fa-solid fa-dumbbell"></i> IRONFIT</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html" style="color:var(--primary)">Produtos</a>
+      <a href="carrinho.html">Carrinho <span id="cartCount">0</span></a>
+      <a href="login.html" style="margin-left:20px; color:#555; font-size:0.8rem;"><i class="fa-solid fa-lock"></i> Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="crud">
+      <h2>Nossos Produtos</h2>
+      <div id="product-list" class="product-grid">
+          <p style="text-align: center; color: #666;">Carregando produtos...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 IRONFIT - Força, Foco e Superação</p>
+  </footer>
+
+  <div id="toast"></div>
+  
+  <!-- SCRIPT CORRIGIDO -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

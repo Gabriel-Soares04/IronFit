@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRONFIT | Carrinho</title>
+  <!-- LINK CORRIGIDO -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <h1><i class="fa-solid fa-dumbbell"></i> IRONFIT STORE</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="carrinho.html" style="color:var(--primary)">Carrinho <span id="cartCount">0</span></a>
+    </nav>
+  </header>
+
+  <main style="min-height: 60vh;">
+    <section class="cart-section">
+      <h2>Seu Carrinho</h2>
+      <div class="cart-grid">
+         <p style="text-align: center; color: white;">Carregando carrinho...</p>
+      </div>
+      <div class="cart-summary">
+        <div class="cart-total"></div>
+        <button class="finalizar" onclick="finalizarCompra()" style="margin-top: 20px; width: 100%;">FINALIZAR COMPRA</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>IRONFIT © 2025 - Força e Performance</p>
+  </footer>
+
+  <div id="toast"></div>
+  
+  <!-- SCRIPT CORRIGIDO -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
